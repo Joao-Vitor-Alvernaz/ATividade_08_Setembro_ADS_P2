@@ -1,0 +1,8 @@
+C:\Users\Vitor\Desktop\Programacao\Atividade-08-setembro\bin\Debug\Atividade-08-setembro.exe.config
+C:\Users\Vitor\Desktop\Programacao\Atividade-08-setembro\bin\Debug\Atividade-08-setembro.exe
+C:\Users\Vitor\Desktop\Programacao\Atividade-08-setembro\bin\Debug\Atividade-08-setembro.pdb
+C:\Users\Vitor\Desktop\Programacao\Atividade-08-setembro\obj\Debug\Atividade-08-setembro.csproj.AssemblyReference.cache
+C:\Users\Vitor\Desktop\Programacao\Atividade-08-setembro\obj\Debug\Atividade-08-setembro.csproj.CoreCompileInputs.cache
+C:\Users\Vitor\Desktop\Programacao\Atividade-08-setembro\obj\Debug\Atividade-08-setembro.exe
+C:\Users\Vitor\Desktop\Programacao\Atividade-08-setembro\obj\Debug\Atividade-08-setembro.pdb
+C:\Users\Vitor\Desktop\Programacao\Atividade-08-setembro\obj\Debug\Atividade-08-setembro.exe.config
